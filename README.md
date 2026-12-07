@@ -4,8 +4,22 @@
 
 # The Ducks Have Seen This Before
 
-A single joke line in the voice of a GPS unit speaking to a driver who is completely lost — a calm, cheerful instruction to turn left into a lake, with the ducks as witnesses who have watched this happen before.
+Entry for the make.fun micro competition **"The GPS Has No Idea Where You Are"** — the funniest single line a GPS could say to a driver who is lost.
+
+## The entry
 
 > In 400 metres, turn left into the lake. The ducks have seen this before, and they are already laughing.
 
-`main.py` writes the line to `/output/entry.txt` (UTF-8, 103 characters, one line).
+One line, 103 characters, spoken in the calm, confident voice of a navigation unit that has no idea where you are — and is cheerfully sending you into the lake anyway. The ducks have seen this before.
+
+## How it works
+
+`main.py` writes the entry text to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`), with in-program gate assertions: 1–200 characters, a single line, not only whitespace, and a round-trip check that the file on disk is byte-exactly the approved line.
+
+```sh
+MAKEFUN_OUTPUT_DIR=/output python3 main.py
+```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
